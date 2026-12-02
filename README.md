@@ -1,5 +1,9 @@
 # IT Asset & Endpoint Compliance Dashboard
 
+## Live Demo
+
+[Launch IT Asset & Endpoint Compliance Dashboard](https://eric-it-endpoint-compliance.streamlit.app/)
+
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
